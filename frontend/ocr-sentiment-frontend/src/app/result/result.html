@@ -1,0 +1,24 @@
+<div class="result-container">
+  <app-navbar></app-navbar>
+  <div class="result-grid">
+    <div class="result-box ml10">
+      <h2>Extracted Text</h2>
+      <div class="text-content">{{ extractedText }}</div>
+    </div>
+    <div class="result-box mr10">
+      <h2>Sentiment Analysis</h2>
+      <span class="sentiment-badge">{{ sentimentLabel | titlecase }}</span>
+      <div class="progress-score-wrapper">
+        <div class="progress-spinner-bg"></div>
+        <mat-progress-spinner [value]="animatedScore" mode="determinate" color="primary"
+          [strokeWidth]="10" [diameter]="115"
+        ></mat-progress-spinner>
+        <div class="score-in-spinner">{{ animatedScore | number:'1.0-0' }}%</div>
+      </div>
+    </div>
+  </div>
+  <div class="actions">
+    <button mat-stroked-button color="accent" (click)="downloadResult()">Download</button>
+    <button mat-raised-button color="primary" routerLink="/upload">New Analysis</button>
+  </div>
+</div>

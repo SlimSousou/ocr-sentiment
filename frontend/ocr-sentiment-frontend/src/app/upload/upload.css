@@ -1,0 +1,87 @@
+.upload-container {
+  background: #13171d;
+  min-height: 100vh;
+  color: #fff;
+}
+.upload-card {
+  margin: 60px auto;
+  max-width: 500px;
+  background: #232733;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dropzone {
+  border: 2px dashed #4a5a7a;
+  border-radius: 12px;
+  background: rgba(35, 39, 51, 0.85);
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-bottom: 32px;
+  transition: all 0.2s;
+}
+.dropzone:hover {
+  background: rgba(35, 39, 51, 0.95);
+  box-shadow: 0 4px 24px rgba(74,144,226,0.10);
+  border-color: #3973b9;
+}
+.dropzone mat-icon {
+  font-size: 28px;
+  color: #fff;
+  background: #3973b9;
+  border-radius: 9px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 8px rgba(74,144,226,0.10);
+}
+.dropzone p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 28px;
+  letter-spacing: 1px;
+}
+.dropzone span {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+}
+button {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 14px 0;
+  margin-top: 18px;
+  border-radius: 9px;
+  background: #3973b9;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  box-shadow: 0 2px 8px rgba(74, 144, 226, 0.18);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #255a97;
+  box-shadow: 0 4px 16px rgba(74, 144, 226, 0.22);
+}

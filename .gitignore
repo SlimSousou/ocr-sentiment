@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+
+# pip env / virtualenv
+Pipfile.lock
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+
+# Data & models (do not commit heavy artifacts)
+backend/finetuned_sentiment_model/
+data/images
+data/images_fr/
+data/test_images/
+
+# Node / frontend
+frontend/ocr-sentiment-frontend/node_modules/
+frontend/ocr-sentiment-frontend/.cache/
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+
+# Git metadata for accidental nested repos (do NOT remove frontend content automatically)
+frontend/ocr-sentiment-frontend/.git

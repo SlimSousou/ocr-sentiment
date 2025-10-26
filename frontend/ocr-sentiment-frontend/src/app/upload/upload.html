@@ -1,0 +1,16 @@
+<div class="upload-container">
+  <app-navbar></app-navbar>
+  <div class="upload-card">
+    <div class="dropzone" (click)="triggerFileInput()" (drop)="onDrop($event)" (dragover)="onDragOver($event)">
+      @if (previewUrl) {
+      <img [src]="previewUrl" alt="Preview" class="preview-img" />
+      } @else {
+      <mat-icon>arrow_downward</mat-icon>
+      <p>Drop a file here or click to browse</p>
+      <span>PNG, JPG, JPEG</span>
+      }
+      <input #fileInput type="file" (change)="onFileSelected($event)" hidden />
+    </div>
+    <button color="primary" (click)="startAnalysis()">Start Analysis</button>
+  </div>
+</div>

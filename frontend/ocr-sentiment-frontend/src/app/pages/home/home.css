@@ -1,0 +1,56 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #13171d;
+  color: #fff;
+  gap: 18px;
+}
+
+
+.logo-circle img {
+  background: #eaeaea;
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 38px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 22px;
+  letter-spacing: 2px;
+  word-spacing: 3px;
+}
+
+p {
+  font-size: 1.3rem;
+  margin-bottom: 38px;
+}
+
+button {
+  font-size: 1.15rem;
+  padding: 16px 44px;
+  margin-top: 18px;
+  border-radius: 12px;
+  background: #3973b9;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  box-shadow: 0 2px 8px rgba(74, 144, 226, 0.18);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+button:hover {
+  background: #255a97;
+  box-shadow: 0 4px 16px rgba(74, 144, 226, 0.22);
+}

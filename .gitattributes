@@ -1,0 +1,25 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# Explicit rules (ensure typical text files are normalized to LF)
+*.py     text eol=lf
+*.md     text eol=lf
+*.txt    text eol=lf
+*.csv    text eol=lf
+*.json   text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.html   text eol=lf
+*.js     text eol=lf
+*.ts     text eol=lf
+
+# Treat model and large binary folders as binary (no EOL conversion)
+backend/finetuned_sentiment_model/** -text
+data/**/*.bin                        -text
+
+# Keep images and other binary files as binary
+*.png    -text
+*.jpg    -text
+*.jpeg   -text
+*.gif    -text
+*.safetensors -text

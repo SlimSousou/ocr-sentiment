@@ -1,0 +1,150 @@
+.result-container {
+  background: #13171d;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.result-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 50px 0px;
+
+}
+
+.result-box {
+  background: #232733;
+  border-radius: 16px;
+  padding: 32px;
+  min-width: 400px;
+  min-height: 260px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.ml10{
+  margin-left: 10px;
+}
+.mr10{
+  margin-right: 10px;
+}
+
+.text-content {
+  margin-top: 16px;
+  font-size: 1.1rem;
+  color: #b0b0b0;
+  line-height: 1.5;
+}
+
+h2{
+  letter-spacing: 1px;
+}
+
+.sentiment-badge {
+  display: inline-block;
+  margin-top: 16px;
+  margin-bottom: 24px;
+  padding: 10px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1.15rem;
+  background: #29487a;
+  color: #fff;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(74, 144, 226, 0.10);
+}
+
+/* Wrapper for the progress score */
+.progress-score-wrapper {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 25px auto 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.progress-spinner-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  box-sizing: border-box;
+  border: 10px solid #5e6770;
+  z-index: 1;
+  background: #232733;
+}
+
+mat-progress-spinner {
+  width: 110px !important;
+  height: 110px !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  background: transparent;
+}
+
+.score-in-spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 38px;
+  margin-bottom: 32px;
+}
+
+.actions button {
+  min-width: 180px;
+  font-size: 1.15rem;
+  padding: 20px 50px;
+  border-radius: 12px;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(74, 144, 226, 0.10);
+  transition: all 0.2s;
+}
+
+button[mat-stroked-button] {
+  background: #232733;
+  color: #fff;
+  border: 2px solid #232733;
+}
+
+button[mat-stroked-button]:hover {
+  background: #181b22;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(74, 144, 226, 0.18);
+}
+
+button[mat-raised-button] {
+  background: #3973b9;
+  color: #121518;
+  border: 2px solid #3973b9;
+}
+
+button[mat-raised-button]:hover {
+  background: #255a97;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(74, 144, 226, 0.22);
+}
+
